@@ -12,7 +12,8 @@ export default function Navbar() {
     { name: 'Lens Science', href: '#science' },
     { name: 'Product Gallery', href: '#gallery' },
     { name: 'Health Guide', href: '#tips' },
-    { name: 'Studio Locator', href: '#locator' }
+    { name: 'Studio Locator', href: '#locator' },
+    { name: 'Staff Portal', href: '#/portal' }
   ];
 
   return (

@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import Lenis from 'lenis';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -12,9 +12,25 @@ import StoreLocator from './components/StoreLocator';
 import Newsletter from './components/Newsletter';
 import Footer from './components/Footer';
 
+// Portal Master view
+import PortalShell from './portal/PortalShell';
+
 export default function App() {
-  // Initialize Lenis Smooth inertia scrolling
+  const [hash, setHash] = useState(window.location.hash);
+
+  // Sync hash routing
   useEffect(() => {
+    const handleHashChange = () => {
+      setHash(window.location.hash);
+    };
+    window.addEventListener('hashchange', handleHashChange);
+    return () => window.removeEventListener('hashchange', handleHashChange);
+  }, []);
+
+  // Initialize Lenis Smooth inertia scrolling ONLY on marketing landing page
+  useEffect(() => {
+    if (hash === '#/portal') return;
+
     const lenis = new Lenis({
       duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -30,16 +46,19 @@ export default function App() {
 
     requestAnimationFrame(raf);
 
-    // Sync scroll-linked animations if needed, Lenis automatically triggers document scroll events
-    // that standard Framer Motion useScroll listens to.
-    
     return () => {
       lenis.destroy();
     };
-  }, []);
+  }, [hash]);
+
+  const isPortal = hash === '#/portal';
+
+  if (isPortal) {
+    return <PortalShell />;
+  }
 
   return (
-    <div className="relative min-h-screen selection:bg-brand-accent selection:text-white antialiased">
+    <div className="relative min-h-screen selection:bg-brand-accent selection:text-white antialiased bg-brand-base text-brand-dark">
       {/* Editorial Grain Overlay */}
       <div className="noise-overlay" />
 

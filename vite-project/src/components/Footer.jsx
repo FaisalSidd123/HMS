@@ -58,6 +58,7 @@ export default function Footer() {
               <li><a href="#mission" className="hover:text-brand-base transition-colors duration-200">Ocular Philosophy</a></li>
               <li><a href="#science" className="hover:text-brand-base transition-colors duration-200">Vacuum Deposition</a></li>
               <li><a href="#tips" className="hover:text-brand-base transition-colors duration-200">Micro-habits Guide</a></li>
+              <li><a href="#/portal" className="hover:text-brand-base transition-colors duration-200 font-semibold text-brand-accent-light">Staff Portal</a></li>
             </ul>
           </div>
 
