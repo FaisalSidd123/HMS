@@ -1,7 +1,14 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React, { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'framer-motion';
 
 export default function Mission() {
+  const containerRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start end", "end start"]
+  });
+  const blobY = useTransform(scrollYProgress, [0, 1], [-80, 80]);
+
   const quote = "We believe that vision is more than simple sight. It is how you engage, perceive, and feel connected to the world around you. Your eyes deserve clinical precision packaged in refined aesthetics.";
   const words = quote.split(" ");
 
@@ -26,7 +33,12 @@ export default function Mission() {
   };
 
   return (
-    <section id="mission" className="py-24 md:py-36 bg-brand-sand/30 px-6 md:px-12 lg:px-24">
+    <section ref={containerRef} id="mission" className="py-24 md:py-36 bg-brand-sand/30 px-6 md:px-12 lg:px-24 relative overflow-hidden">
+      {/* Organic ambient background blob */}
+      <motion.div 
+        style={{ y: blobY }}
+        className="absolute top-1/4 left-0 w-[450px] h-[450px] bg-brand-accent/[0.18] rounded-full blur-3xl pointer-events-none -z-10 -translate-x-1/4"
+      />
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
         
         {/* Asymmetric Offset-Cropped Portrait Image */}

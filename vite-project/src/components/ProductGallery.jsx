@@ -125,7 +125,15 @@ export default function ProductGallery() {
   ];
 
   return (
-    <section id="gallery" className="py-24 md:py-36 bg-brand-sand/15 overflow-hidden">
+    <section id="gallery" className="py-24 md:py-36 bg-brand-sand/15 overflow-hidden relative">
+      {/* Subtle gallery dot grid */}
+      <div 
+        className="absolute inset-0 pointer-events-none -z-10 opacity-[0.16]" 
+        style={{
+          backgroundImage: "radial-gradient(#B45309 1.5px, transparent 1.5px)",
+          backgroundSize: "32px 32px"
+        }}
+      />
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
         
         {/* Section Header */}

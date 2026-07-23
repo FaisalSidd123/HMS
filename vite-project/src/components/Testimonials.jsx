@@ -117,10 +117,14 @@ function VoiceCard({ name, role, quote, image, rotation, offset, waveHeights }) 
 
 export default function Testimonials() {
   return (
-    <section className="py-24 md:py-36 bg-brand-sand/30 overflow-hidden relative border-t border-brand-sand">
-      {/* Decorative Blur Backgrounds */}
-      <div className="absolute top-12 left-10 w-96 h-96 rounded-full bg-brand-accent/5 filter blur-3xl -z-10" />
-      <div className="absolute bottom-12 right-10 w-96 h-96 rounded-full bg-brand-accent/5 filter blur-3xl -z-10" />
+    <section className="py-24 md:py-36 bg-[#F6F2EA] overflow-hidden relative border-t border-brand-sand">
+      {/* Faint oversized quote glyphs */}
+      <div className="absolute top-8 left-8 text-brand-accent/[0.14] pointer-events-none -z-10 select-none">
+        <span className="font-serif text-[260px] leading-none">“</span>
+      </div>
+      <div className="absolute bottom-8 right-8 text-brand-accent/[0.14] pointer-events-none -z-10 select-none">
+        <span className="font-serif text-[260px] leading-none">”</span>
+      </div>
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
         

@@ -20,7 +20,11 @@ export default function BookingTryOn() {
   const times = ["09:30 AM", "11:00 AM", "01:30 PM", "03:00 PM", "04:30 PM"];
 
   return (
-    <section id="booking" className="py-24 md:py-36 bg-brand-base relative overflow-hidden border-t border-brand-sand">
+    <section id="booking" className="py-24 md:py-36 bg-brand-base relative overflow-hidden border-t border-brand-sand z-10">
+      {/* Diagonal soft-color band (amber-to-cream gradient at an angle) */}
+      <div 
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[160%] h-[55%] bg-gradient-to-r from-brand-accent/[0.14] via-brand-sand/85 to-brand-base -z-10 pointer-events-none transform -rotate-6"
+      />
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
         
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">

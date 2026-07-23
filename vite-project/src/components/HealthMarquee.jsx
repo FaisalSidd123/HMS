@@ -45,7 +45,14 @@ export default function HealthMarquee() {
   const marqueeItems = [...tips, ...tips, ...tips];
 
   return (
-    <section id="tips" className="py-24 md:py-36 bg-brand-base border-t border-brand-sand">
+    <section id="tips" className="py-24 md:py-36 bg-gradient-to-b from-brand-sand/30 to-brand-base border-t border-brand-sand relative overflow-hidden">
+      {/* Horizontal decorative guidelines with ticks */}
+      <div className="absolute top-12 left-0 w-full h-[1px] bg-brand-accent/[0.18]" />
+      <div className="absolute bottom-12 left-0 w-full h-[1px] bg-brand-accent/[0.18]" />
+      <div className="absolute top-12 left-[15%] w-2 h-3 border-l border-brand-accent/40 -translate-y-1" />
+      <div className="absolute top-12 left-[80%] w-2 h-3 border-l border-brand-accent/40 -translate-y-1" />
+      <div className="absolute bottom-12 left-[30%] w-2 h-3 border-l border-brand-accent/40 -translate-y-1" />
+      <div className="absolute bottom-12 left-[70%] w-2 h-3 border-l border-brand-accent/40 -translate-y-1" />
       <div className="max-w-7xl mx-auto">
         
         {/* Section Header */}

@@ -68,6 +68,21 @@ export default function LensDiagram() {
       id="science" 
       className="py-24 md:py-36 bg-brand-base border-t border-brand-sand relative overflow-hidden"
     >
+      {/* Faint concentric diagnostic circles echoing lens shapes */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] pointer-events-none -z-10 opacity-[0.22] animate-[spin_100s_linear_infinite]">
+        <svg viewBox="0 0 800 800" className="w-full h-full stroke-brand-accent fill-none">
+          <circle cx="400" cy="400" r="120" strokeWidth="1.5" strokeDasharray="4 4" />
+          <circle cx="400" cy="400" r="220" strokeWidth="1.5" />
+          <circle cx="400" cy="400" r="320" strokeWidth="1.5" strokeDasharray="8 8" />
+          <circle cx="400" cy="400" r="380" strokeWidth="1.5" />
+          <line x1="400" y1="0" x2="400" y2="800" strokeWidth="0.5" strokeDasharray="2 2" />
+          <line x1="0" y1="400" x2="800" y2="400" strokeWidth="0.5" strokeDasharray="2 2" />
+        </svg>
+      </div>
+
+      {/* Radial soft glow overlay */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-accent/[0.12] rounded-full blur-3xl pointer-events-none -z-20" />
+
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
         
         {/* Section Heading */}

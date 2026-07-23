@@ -57,9 +57,16 @@ export default function Newsletter() {
   };
 
   return (
-    <section className="py-24 md:py-36 bg-gradient-to-tr from-brand-sand via-brand-accent/5 to-brand-sand/50 relative overflow-hidden border-t border-brand-sand">
-      {/* Decorative backdrop shapes */}
-      <div className="absolute w-[500px] h-[500px] rounded-full bg-brand-accent/5 filter blur-[120px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10" />
+    <section className="py-24 md:py-36 bg-gradient-to-tr from-[#EBDCCB] via-[#FCFAF5] to-[#EBDCCB] relative overflow-hidden border-t border-brand-sand z-10">
+      {/* Scattered thin outline decorative shapes */}
+      <div className="absolute top-12 left-12 w-16 h-16 border border-brand-accent/35 rounded-full pointer-events-none -z-10 opacity-80" />
+      <div className="absolute bottom-24 right-16 w-24 h-24 border border-brand-accent/35 rounded-full pointer-events-none -z-10 opacity-80" />
+      <div className="absolute top-1/4 right-[20%] text-brand-accent/55 font-light text-3xl pointer-events-none -z-10 opacity-80 select-none">
+        +
+      </div>
+      <div className="absolute bottom-1/3 left-[25%] text-brand-accent/55 font-light text-3xl pointer-events-none -z-10 opacity-80 select-none">
+        +
+      </div>
 
       <div className="max-w-4xl mx-auto px-6 md:px-12 text-center flex flex-col items-center">
 

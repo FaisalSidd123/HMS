@@ -38,6 +38,15 @@ export default function StoreLocator() {
 
   return (
     <section id="locator" className="py-24 md:py-36 bg-brand-sand/30 overflow-hidden relative border-t border-brand-sand">
+      {/* Abstract stylized map route winding in the background */}
+      <div className="absolute inset-y-0 left-0 w-[45%] opacity-[0.25] pointer-events-none -z-10">
+        <svg viewBox="0 0 300 600" className="w-full h-full stroke-brand-accent fill-none" strokeWidth="2.5" strokeLinecap="round">
+          <path d="M -20,60 C 140,110 50,220 180,270 C 270,300 230,420 110,490 C 50,530 130,620 150,680" strokeDasharray="6 6" />
+          <circle cx="95" cy="165" r="4" className="fill-brand-accent" />
+          <circle cx="180" cy="270" r="4" className="fill-brand-accent" />
+          <circle cx="150" cy="480" r="4" className="fill-brand-accent" />
+        </svg>
+      </div>
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
         
         {/* Section Header */}
