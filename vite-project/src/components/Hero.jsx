@@ -127,7 +127,7 @@ export default function Hero() {
             initial="hidden"
             animate="visible"
             exit="hidden"
-            className="bg-brand-base/70 backdrop-blur-md border border-brand-sand/40 p-8 md:p-10 rounded-[28px] shadow-2xl relative"
+            className="bg-brand-base/45 backdrop-blur-md border border-brand-sand/40 p-8 md:p-10 rounded-[28px] shadow-2xl relative"
           >
             {/* Top credibility radar */}
             <div className="inline-flex items-center gap-1.5 bg-brand-accent/15 border border-brand-accent/25 rounded-full px-3 py-1 text-[9px] font-sans font-bold uppercase tracking-wider text-brand-accent mb-6">
