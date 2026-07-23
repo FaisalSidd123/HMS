@@ -6,47 +6,35 @@ import useMagnetic from '../hooks/useMagnetic';
 const slides = [
   {
     id: 1,
-    label: "Surgery",
-    eyebrow: "Advanced Ophthalmic Surgery",
-    headline: "Precision surgical care for vision correction.",
-    description: "Safeguard your sight with advanced clinical procedures. From premium laser lens implants to corneal therapy, our board-certified surgeons restore absolute clarity.",
-    image: "https://images.unsplash.com/photo-1770217757395-f14e9c2f601b?w=1920&q=80&fm=jpg&fit=crop",
-    scrimStyle: "from-brand-base/70 via-brand-base/30 to-transparent",
-    credibility: "Board-Certified Ophthalmology Surgeons",
-    credIcon: Award,
-    stat: "42k+ Exams Done"
-  },
-  {
-    id: 2,
     label: "Diagnostics",
     eyebrow: "Wavefront Eye Mapping",
     headline: "We map 20,000 unique points on your cornea.",
     description: "Dynamic wavefront diagnostics identify microscopic visual aberrations. Get custom clinical diagnostics with 25x the resolution of standard eye exams.",
-    image: "https://images.unsplash.com/photo-1682663946978-48c2c9f8ffe9?w=1920&q=80&fm=jpg&fit=crop",
+    image: "https://images.pexels.com/photos/6129044/pexels-photo-6129044.jpeg",
     scrimStyle: "from-brand-base/70 via-brand-base/35 to-transparent",
     credibility: "FDA-Cleared Wavefront Tech",
     credIcon: Cpu,
     stat: "Clinical Precision"
   },
   {
-    id: 3,
+    id: 2,
     label: "Consultation",
     eyebrow: "Clinical Care Partners",
     headline: "Every vision diagnosis is a clinical partnership.",
     description: "Consult with resident medical professionals. We build dedicated ocular health pathways, tailoring treatment for dry-eye syndroms, glare, and pressure relief.",
-    image: "https://images.unsplash.com/photo-1542432389-f0617e6b09bd?w=1920&q=80&fm=jpg&fit=crop",
+    image: "https://images.pexels.com/photos/8325941/pexels-photo-8325941.jpeg",
     scrimStyle: "from-brand-base/70 via-brand-base/30 to-transparent",
     credibility: "Resident Medical Optometrists",
     credIcon: ShieldCheck,
     stat: "12+ Years Practice"
   },
   {
-    id: 4,
+    id: 3,
     label: "Ocular Fitting",
     eyebrow: "Tailored Axis Calibration",
     headline: "Biological design. Calibrated for your life.",
     description: "Our optical specialists adjust frames directly against facial symmetry, aligning custom progressive focal points with your natural posture and pupillary distance.",
-    image: "https://images.unsplash.com/photo-1576210117723-cd06449a467d?w=1920&q=80&fm=jpg&fit=crop",
+    image: "https://images.pexels.com/photos/5996597/pexels-photo-5996597.jpeg",
     scrimStyle: "from-brand-base/70 via-brand-base/35 to-transparent",
     credibility: "Hand-Calibrated Optical Focus",
     credIcon: Activity,
@@ -57,7 +45,7 @@ const slides = [
 export default function Hero() {
   const [currentSlide, setCurrentSlide] = useState(0);
   const { ref: ctaRef, position: ctaPos } = useMagnetic();
-  
+
   // Parallax scroll transforms
   const { scrollY } = useScroll();
   const yParallax = useTransform(scrollY, [0, 800], [0, 120]);
